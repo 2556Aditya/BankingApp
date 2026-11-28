@@ -1,0 +1,100 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        x:Class="MemberManagement.MainWindow"
+        Title="MySQL CONNECTION SYSTEM"
+        Width="1100"
+        Height="750"
+        WindowStartupLocation="CenterScreen">
+
+    <StackPanel Margin="20" Spacing="15">
+
+        <TextBlock Text="MySQL CONNECTION SYSTEM"
+                   FontSize="32"
+                   FontWeight="Bold"
+                   HorizontalAlignment="Center"/>
+
+        <Separator/>
+
+        <TextBlock Text="Member Information"
+                   FontSize="22"
+                   FontWeight="Bold"/>
+
+        <Grid ColumnDefinitions="*,*,*"
+              RowDefinitions="Auto,Auto,Auto"
+              ColumnSpacing="20"
+              RowSpacing="15">
+
+            <StackPanel Grid.Row="0" Grid.Column="0" Spacing="5">
+                <TextBlock Text="First Name"/>
+                <TextBox x:Name="FirstNameBox"/>
+            </StackPanel>
+
+            <StackPanel Grid.Row="0" Grid.Column="1" Spacing="5">
+                <TextBlock Text="Surname"/>
+                <TextBox x:Name="SurnameBox"/>
+            </StackPanel>
+
+            <StackPanel Grid.Row="0" Grid.Column="2" Spacing="5">
+                <TextBlock Text="Gender"/>
+                <ComboBox>
+                    <ComboBoxItem Content="Male"/>
+                    <ComboBoxItem Content="Female"/>
+                    <ComboBoxItem Content="Other"/>
+                </ComboBox>
+            </StackPanel>
+
+            <StackPanel Grid.Row="1" Grid.Column="0" Spacing="5">
+                <TextBlock Text="Address"/>
+                <TextBox x:Name="AddressBox"/>
+            </StackPanel>
+
+            <StackPanel Grid.Row="1" Grid.Column="1" Spacing="5">
+                <TextBlock Text="Mobile"/>
+                <TextBox x:Name="MobileBox"/>
+            </StackPanel>
+
+            <StackPanel Grid.Row="1" Grid.Column="2" Spacing="5">
+                <TextBlock Text="Post Code"/>
+                <TextBox x:Name="PostCodeBox"/>
+            </StackPanel>
+
+            <StackPanel Grid.Row="2" Grid.Column="0" Spacing="5">
+                <TextBlock Text="Email"/>
+                <TextBox x:Name="EmailBox"/>
+            </StackPanel>
+
+            <StackPanel Grid.Row="2" Grid.Column="1" Spacing="5">
+                <TextBlock Text="Member Type"/>
+                <ComboBox>
+                    <ComboBoxItem Content="Regular"/>
+                    <ComboBoxItem Content="Premium"/>
+                </ComboBox>
+            </StackPanel>
+
+        </Grid>
+
+        <Separator/>
+
+        <TextBlock Text="Member Records"
+                   FontSize="20"
+                   FontWeight="Bold"/>
+
+        <Border Background="LightGray"
+                Height="220"
+                CornerRadius="5"/>
+
+        <StackPanel Orientation="Horizontal"
+                    HorizontalAlignment="Center"
+                    Spacing="15">
+
+            <Button Content="Add New" Width="120"/>
+            <Button Content="Display" Width="120"/>
+            <Button Content="Delete" Width="120"/>
+            <Button Content="Reset" Width="120"/>
+            <Button Content="Exit" Width="120"/>
+
+        </StackPanel>
+
+    </StackPanel>
+
+</Window>
